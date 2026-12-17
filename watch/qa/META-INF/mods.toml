@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="watchlab"
+version="0.2.0"
+displayName="B01 Night Watch test only"
+description="Local client test fixture. No gameplay registration."
+[[dependencies.watchlab]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.28]"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.watchlab]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="CLIENT"
