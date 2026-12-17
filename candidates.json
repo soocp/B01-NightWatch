@@ -1,0 +1,202 @@
+[
+  {
+    "order": 1,
+    "group": "前置",
+    "name": "MezzConfig",
+    "version": "0.7.1",
+    "side": "BOTH",
+    "file": "mezz_config-1.20.1-forge-0.7.1.jar",
+    "source": "https://modrinth.com/mod/mezzconfig/version/wcPo3ErK",
+    "check": "JEI 前置，Beta，需复查实际范围"
+  },
+  {
+    "order": 2,
+    "group": "指定",
+    "name": "JEI",
+    "version": "15.75.0.244",
+    "side": "BOTH",
+    "file": "jei-1.20.1-forge-15.75.0.244.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/jei/files/9882487",
+    "check": "配方显示与实际加工、合成一致"
+  },
+  {
+    "order": 3,
+    "group": "补选",
+    "name": "Jade",
+    "version": "11.13.3",
+    "side": "BOTH",
+    "file": "Jade-1.20.1-Forge-11.13.3.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/jade/files/8479276",
+    "check": "未搜索时不泄露内容"
+  },
+  {
+    "order": 4,
+    "group": "补选",
+    "name": "AppleSkin",
+    "version": "2.5.1",
+    "side": "BOTH",
+    "file": "appleskin-forge-mc1.20.1-2.5.1.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/appleskin/files/4770828",
+    "check": "核对食品提示与饱和度，检查 HUD 遮挡"
+  },
+  {
+    "order": 5,
+    "group": "补选",
+    "name": "Mouse Tweaks",
+    "version": "2.25.1",
+    "side": "CLIENT",
+    "file": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks/files/5338457",
+    "check": "批量拖拽，交易不重复发货或扣款；独立服不得放置"
+  },
+  {
+    "order": 6,
+    "group": "指定",
+    "name": "JourneyMap",
+    "version": "6.0.9",
+    "side": "BOTH",
+    "file": "journeymap-forge-1.20.1-6.0.9.jar",
+    "source": "https://modrinth.com/plugin/journeymap/version/qzSNw4XG",
+    "check": "路标重登可用，室内敌人不提前暴露，禁用第二小地图"
+  },
+  {
+    "order": 7,
+    "group": "指定",
+    "name": "Farmer’s Delight",
+    "version": "1.3.4",
+    "side": "BOTH",
+    "file": "FarmersDelight-1.20.1-1.3.4.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/8765179",
+    "check": "购物、烹饪、食用，再种植补给"
+  },
+  {
+    "order": 8,
+    "group": "前置",
+    "name": "Framework",
+    "version": "0.7.15",
+    "side": "BOTH",
+    "file": "framework-forge-1.20.1-0.7.15.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/framework/files/6531428",
+    "check": "家具前置，Beta，需复查实际范围"
+  },
+  {
+    "order": 9,
+    "group": "补选",
+    "name": "Refurbished Furniture",
+    "version": "1.0.20",
+    "side": "BOTH",
+    "file": "refurbished_furniture-forge-1.20.1-1.0.20.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture/files/7110922",
+    "check": "核实一件可存物家具，破坏重放无刷新"
+  },
+  {
+    "order": 10,
+    "group": "前置",
+    "name": "Sophisticated Core",
+    "version": "1.5.43.2516",
+    "side": "BOTH",
+    "file": "sophisticatedcore-1.20.1-1.5.43.2516.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/10093922",
+    "check": "背包前置，需复查实际范围"
+  },
+  {
+    "order": 11,
+    "group": "指定",
+    "name": "Sophisticated Backpacks",
+    "version": "3.26.27.2293",
+    "side": "BOTH",
+    "file": "sophisticatedbackpacks-1.20.1-3.26.27.2293.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks/files/10219307",
+    "check": "满包丢弃、拾回、重连后核对逐槽数量"
+  },
+  {
+    "order": 12,
+    "group": "指定",
+    "name": "Carry On",
+    "version": "2.1.2.7",
+    "side": "BOTH",
+    "file": "carryon-forge-1.20.1-2.1.2.7.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/carry-on/files/4882500",
+    "check": "搬放普通箱不重刷，军警商人不可搬"
+  },
+  {
+    "order": 13,
+    "group": "补选",
+    "name": "Storage Drawers",
+    "version": "12.15.1",
+    "side": "BOTH",
+    "file": "StorageDrawers-forge-1.20.1-12.15.1.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/storage-drawers/files/8997897",
+    "check": "机械进出货，重启后库存守恒"
+  },
+  {
+    "order": 14,
+    "group": "指定",
+    "name": "Create",
+    "version": "6.0.8",
+    "side": "BOTH",
+    "file": "create-1.20.1-6.0.8.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/create/files/7178761",
+    "check": "停机重启守恒，受保护库存不可抽取，无额外 Flywheel"
+  },
+  {
+    "order": 15,
+    "group": "补选",
+    "name": "Immersive Engineering",
+    "version": "10.2.0-183",
+    "side": "BOTH",
+    "file": "ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/immersive-engineering/files/6206989",
+    "check": "供电，重复加工套利，运行与停机负载"
+  },
+  {
+    "order": 16,
+    "group": "指定",
+    "name": "Yes Steve Model",
+    "version": "2.6.5",
+    "side": "BOTH",
+    "file": "ysm-2.6.5-forge+mc1.20.1-release.jar",
+    "source": "https://modrinth.com/mod/yes-steve-model/version/Zqooxsd2",
+    "check": "换装、搬箱、持枪、拔刀、重连、旁观视角与默认模型对照"
+  },
+  {
+    "order": 17,
+    "group": "玩法候选",
+    "name": "WH: NPCs",
+    "version": "1.0.2",
+    "side": "BOTH",
+    "file": "wh_npcs-forge-1.20.1-1.0.2.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/without-honor-npcs/files/9620994",
+    "check": "同版联机、交易限购、庇护与每人声望隔离"
+  },
+  {
+    "order": 18,
+    "group": "玩法候选",
+    "name": "Undead Nights",
+    "version": "3.0.0",
+    "side": "BOTH",
+    "file": "UndeadNights-3.0.0-Forge-mc1.20.1.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/undead-nights/files/10327363",
+    "check": "零场前夜、两次守夜，重进不重复，只保留一个事件源"
+  },
+  {
+    "order": 19,
+    "group": "玩法候选",
+    "name": "TaCZ",
+    "version": "1.2.0-hotfix2",
+    "side": "BOTH",
+    "file": "tacz-forge-1.20.1-1.2.0-hotfix2.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero/files/10115732",
+    "check": "独测枪械、阶段限制，再与拔刀剑和模型合测"
+  },
+  {
+    "order": 20,
+    "group": "玩法候选",
+    "name": "SlashBlade: Resharped",
+    "version": "1.9.67",
+    "side": "BOTH",
+    "file": "SlashBladeResharped-1.20.1-1.9.67.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/slashblade-resharped/files/9864144",
+    "check": "独测近战，再与枪械和模型合测"
+  }
+]

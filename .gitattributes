@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.zip binary
+*.ps1 text eol=lf
+*.cjs text eol=lf
+*.java text eol=lf
+*.mcmeta text eol=lf
